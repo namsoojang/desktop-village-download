@@ -12,9 +12,26 @@
 
 Windows 10과 11에서 쓸 수 있습니다. 새 버전은 앱이 알려 줍니다.
 
+## 삭제
+
+Windows **설정 → 앱**에서 데스크톱 빌리지를 찾아 제거합니다. 마을 기록을 남길지 지울지 고를 수 있습니다. (0.9.0부터)
+
 ## 알아 두실 점
 
-- 마을 기록은 내 컴퓨터에만 저장됩니다.
+- 마을 기록은 내 컴퓨터(`%LOCALAPPDATA%\HanPyeomVillage`)에만 저장됩니다. 제작자에게 보내는 정보는 없습니다.
+- 마을이 자라도록 키보드나 마우스를 마지막으로 쓴 때만 확인합니다. 무엇을 입력했는지는 읽지 않습니다.
 - 앱은 새 버전이 있는지 확인하려고 GitHub에 접속합니다. 설정에서 끌 수 있습니다.
 - GitHub 연결은 선택입니다. 앱은 내 기여 수만 읽습니다. 다만 로그인은 GitHub 공식 도구(GitHub CLI)가 맡고, 그 도구는 저장소 접근까지 포함한 권한을 요청합니다.
 - 마을 그림은 생성형 AI(Google Gemini)로 만들고 다듬었습니다.
+
+---
+
+## English
+
+A small village that quietly grows along the bottom of your desktop. It starts under the stars and slowly becomes hovels, thatched huts, stone houses and a windmill.
+
+1. **[Download HanPyeomVillage-Setup.exe](https://github.com/namsoojang/desktop-village-download/releases/latest/download/HanPyeomVillage-Setup.exe)** and run it (Windows 10 or 11, no administrator rights needed).
+2. If Windows shows "Windows protected your PC", choose **More info → Run anyway**. The program is not signed with a paid certificate.
+3. The app follows the language of Windows. Right-click the village → Settings → Language to change it (0.9.0 and later).
+
+Your village is stored only on your PC and nothing is sent to the author. The app checks when the keyboard or mouse was last used, never what was typed, and contacts GitHub to look for new versions (you can turn this off). Connecting GitHub is optional: the app reads only your contribution count, but GitHub's own tool (GitHub CLI) asks for wider permissions, including repository access. The pictures were made with generative AI (Google Gemini) and edited.
